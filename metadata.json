@@ -1,0 +1,6 @@
+{
+  "name": "اسكور هيرو — Score! Hero",
+  "description": "لعبة كرة قدم ثلاثية الأبعاد بنظام التمرير والتسديد المقوس — اسحب الكرة، اصنع الأهداف، واصعد في مسيرتك الاحترافية نحو المجد.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
